@@ -38,7 +38,7 @@ public class MainActivity extends AppCompatActivity {
             public boolean shouldOverrideUrlLoading(android.webkit.WebView view, String url) {
                 return mjmHandleExternalUrl(url);
             }
-        );
+        });
         webView.loadUrl("https://mollapara-jumma-masjid.pages.dev");
     }
 
